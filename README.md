@@ -11,8 +11,8 @@ The NextXus custom AI Sims service page. NextXus builds custom AI Sims: personas
 
 ## Live
 
-https://keywebco.github.io/nextxus-build-sim/
+https://next-xus.net/nextxus-build-sim/
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).

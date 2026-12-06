@@ -66,7 +66,7 @@ These are requirements, not built features:
    (`Keywebco/sovereign-knowledge-os/knowledge/echo-core.md`). The file IS the
    working memory.
 2. **EC-64 Protocol / Echo 64** — ONE encoding system
-   (`Keywebco/echo-64`, https://keywebco.github.io/echo-64/).
+   (`Keywebco/echo-64`, https://next-xus.net/echo-64/).
 3. **EchoCore64 — the continuity / capsule system** — Roger's temporary
    long-term memory system, protocol v4.0-RC1 (record only, in
    `Keywebco/sovereign-knowledge-os/knowledge/echocore64-continuity-protocol.md`;
